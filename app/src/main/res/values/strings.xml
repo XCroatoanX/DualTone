@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">DualTone</string>
+    <string name="app_subtitle">Separate ringtones for each SIM</string>
+    <string name="sim_slot_label">SIM %1$d</string>
+    <string name="sim_esim_badge">eSIM</string>
+    <string name="sim_physical_badge">Physical SIM</string>
+    <string name="sim_not_detected">No active SIM detected</string>
+    <string name="sim_permission_needed_carrier">Grant Phone permission to read carrier</string>
+    <string name="ringtone_section_label">Incoming call ringtone</string>
+    <string name="ringtone_system_default">System default</string>
+    <string name="ringtone_system_default_with_name">System default (%1$s)</string>
+    <string name="ringtone_silent">Silent</string>
+    <string name="change_ringtone">Change ringtone</string>
+    <string name="change_ringtone_cd">Change ringtone for SIM %1$d</string>
+    <string name="reset_to_default">Reset</string>
+    <string name="reset_to_default_cd">Reset SIM %1$d ringtone to default</string>
+    <string name="preview_ringtone_cd">Preview SIM %1$d ringtone</string>
+    <string name="stop_preview_cd">Stop SIM %1$d ringtone preview</string>
+    <string name="ringtone_picker_title">Ringtone for SIM %1$d</string>
+    <string name="ringtone_saved_toast">Saved ringtone for SIM %1$d</string>
+    <string name="setup_title">Setup required</string>
+    <string name="setup_subtitle">Allow DualTone to save a separate ringtone for each SIM and detect the incoming SIM before your phone rings.</string>
+    <string name="status_ready_title">Active for dual-SIM calls</string>
+    <string name="status_ready_subtitle">Incoming calls on SIM 1 and SIM 2 will play their assigned ringtone.</string>
+    <string name="perm_call_screening_title">Call screening role</string>
+    <string name="perm_call_screening_desc">Detects which SIM receives an incoming call before ringing starts.</string>
+    <string name="perm_write_settings_title">Modify system settings</string>
+    <string name="perm_write_settings_desc">Lets DualTone assign the chosen ringtone to each SIM in system settings.</string>
+    <string name="perm_phone_title">Phone state access</string>
+    <string name="perm_phone_desc">Identifies SIM 1, SIM 2, and carrier names.</string>
+    <string name="perm_contacts_title">Contacts access</string>
+    <string name="perm_contacts_desc">Android only routes calls from saved contacts to DualTone when this is allowed.</string>
+    <string name="grant_action">Allow</string>
+    <string name="granted_label">Allowed</string>
+    <string name="last_routed_label">Last routed: %1$s</string>
+</resources>
