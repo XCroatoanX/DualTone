@@ -70,7 +70,7 @@ adb install -r app-release.apk
 You need JDK 17+ and the Android SDK with **API 37** installed.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/XCroatoanX/DualTone.git
 cd DualTone
 ./gradlew :app:assembleDebug
 ```
